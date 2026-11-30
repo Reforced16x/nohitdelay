@@ -1,5 +1,7 @@
 # RNHD (No Hit Delay)
 
+OneClient native (no forgecompat) no hit delay mod.
+
 [![Downloads](https://img.shields.io/github/downloads/Reforced16x/nohitdelay/total?style=for-the-badge)](https://github.com/Reforced16x/nohitdelay/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/Reforced16x/nohitdelay/latest/total?style=for-the-badge)](https://github.com/Reforced16x/nohitdelay/releases/latest)
 
